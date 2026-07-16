@@ -1,0 +1,373 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    background:#f4f4f4;
+
+}
+
+
+/* Header */
+
+.header{
+
+    background:linear-gradient(135deg,#8b0000,#ff4d4d);
+
+    color:white;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.header h1{
+
+    font-size:28px;
+
+}
+
+
+.header a{
+
+    background:white;
+
+    color:#b30000;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+}
+
+
+
+/* Container */
+
+.container{
+
+    width:90%;
+
+    margin:30px auto;
+
+}
+
+
+
+/* Dashboard cards */
+
+.cards{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:25px;
+
+}
+
+
+.card{
+
+    background:white;
+
+    width:250px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 0 15px #ccc;
+
+}
+
+
+.card h3{
+
+    color:#b30000;
+
+    font-size:35px;
+
+}
+
+
+
+/* Buttons */
+
+.btn{
+
+    display:inline-block;
+
+    background:#b30000;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    margin:10px 0;
+
+}
+
+
+.btn:hover{
+
+    background:#800000;
+
+}
+
+
+
+/* Forms */
+
+form{
+
+    background:white;
+
+    width:400px;
+
+    margin:20px auto;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 0 15px #ccc;
+
+}
+
+
+
+input, select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+}
+
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#b30000;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+button:hover{
+
+    background:#800000;
+
+}
+
+
+
+/* Tables */
+
+table{
+
+    width:100%;
+
+    background:white;
+
+    border-collapse:collapse;
+
+    margin-top:25px;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+
+th{
+
+    background:#b30000;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+
+td{
+
+    padding:12px;
+
+    border-bottom:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+
+tr:hover{
+
+    background:#f9f9f9;
+
+}
+
+
+
+/* Home page */
+
+.home-container{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+
+
+.home-container h1{
+
+    color:#b30000;
+
+    font-size:45px;
+
+}
+
+
+
+.home-container p{
+
+    margin:15px;
+
+    font-size:18px;
+
+}
+
+
+
+.blood-icon{
+
+    font-size:70px;
+
+}
+/* Dashboard improvement */
+
+.container h2{
+
+    margin-top:30px;
+    margin-bottom:15px;
+    color:#8b0000;
+
+}
+
+
+
+.cards{
+
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:25px 0;
+
+}
+
+
+
+.card{
+
+    flex:1;
+    min-width:220px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.card h3{
+
+    font-size:40px;
+    color:#b30000;
+    margin-bottom:10px;
+
+}
+
+
+
+table{
+
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.btn{
+
+    margin-right:10px;
+    margin-top:15px;
+
+}
+
+
+
+/* Dashboard welcome */
+
+.container p{
+
+    color:#555;
+    font-size:18px;
+
+}
